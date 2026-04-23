@@ -1,0 +1,550 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    cursor: pointer;
+    height: auto;
+    width: 100%;
+    display: block;
+}
+
+nav {
+    height: 60px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    z-index: 100;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: space-between;
+    padding: 0 20px;
+    background: white;
+    padding-left: 15px;
+}
+.search-mobile {
+    display: none;
+}
+
+.yt {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.mic {
+    width: 40px;
+    margin-left: 10px;
+    background: #f0f0f0;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.middle {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+}
+
+.nav .ytlogo {
+    width: 80px;
+    padding: 0 0 0 20px;
+}
+
+.ham {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    display: block;
+    object-fit: contain;
+}
+.country {
+    font-size: 10px;
+    color: #606060;
+    position: relative;
+    top: -6px;
+    margin-left: 2px;
+}
+.logo {
+    width: 32px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.yt-text {
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Roboto", Arial, sans-serif;
+    letter-spacing: -0.1px;
+    color: black;
+}
+
+.contain {
+    display: flex;
+    height: 100vh;
+    padding-top: 60px;
+    overflow-x: hidden;
+}
+
+.scroll1 {
+    overflow-y: hidden;
+    height: 100%;
+    scrollbar-width: thin;
+    scrollbar-color: gray transparent;
+}
+
+.scroll1:hover {
+    overflow-y: auto;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    padding-right: 25px;
+    gap: 20px;
+}
+
+.upload {
+    width: 25px;
+    cursor: pointer;
+}
+
+.bell {
+    width: 40px;
+    cursor: pointer;
+    outline: none;
+    border: none;
+}
+
+.profile {
+    border-radius: 50%;
+    width: 30px;
+}
+
+.searchbox {
+    display: flex;
+    width: 100%;
+    height: 45px;
+    max-width: 600px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.searchbox input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.search {
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-left: none;
+    border-radius: 0 20px 20px 0;
+    padding: 10px 15px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+.icon {
+    width: 50px;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100%;
+    background: #fff;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.sidebar a img {
+    width: 20px;
+    margin-right: 10px;
+}
+
+.sidebar a:hover {
+    background: #f0f0f0;
+}
+
+.sidebar-1 a {
+    text-decoration: none;
+    color: black;
+    width: 200px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    border-radius: 10px;
+}
+
+a:hover {
+    font-weight: bold;
+}
+
+a img {
+    width: 35px;
+    margin-left: 10px;
+}
+
+p {
+    font-size: medium;
+    margin-left: 15px;
+}
+
+.sidebar-1 {
+    margin-top: 10px;
+    font-style: bold;
+}
+
+.sidebar-2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+.sidebar-2 a {
+    text-decoration: none;
+    color: black;
+    width: 200px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    border-radius: 10px;
+}
+
+.you {
+    font-weight: bold;
+    font-size: medium;
+}
+
+.sidebar-3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+.sidebar-3 a {
+    text-decoration: none;
+    color: black;
+    width: 200px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    margin-top: 10px;
+}
+
+.sub {
+    font-weight: bold;
+    font-size: medium;
+}
+
+.category {
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 40;
+    padding-top: 10px;
+}
+
+ul {
+    display: flex;
+    padding: 5px;
+    margin: 10px;
+    list-style-type: none;
+}
+
+li.active {
+    margin-left: 10px;
+    display: block;
+    padding: 8px;
+    background-color: #e5e5e5;
+    text-decoration: none;
+    justify-content: space-between;
+    font-size: medium;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #F2F2F2;
+    color: black;
+}
+
+li.active:hover {
+    border-color: black;
+}
+
+.mainContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.card {
+    display: block;
+    gap: 10px;
+    width: 100%;
+    padding: 2px;
+}
+
+.thumbnailContainer img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.channelDetails {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.detailContainer {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    align-items: flex-start;
+}
+
+.title {
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0;
+}
+
+.channelLogo img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.title p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: normal;
+}
+
+.channelDetails {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.text {
+    flex: 1;
+    min-width: 0;
+}
+.dots {
+    padding: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+}
+
+.dots img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.dots:hover {
+    background-color: #f0f0f0;
+    border-radius: 50%;
+}
+
+.main {
+    flex: 1;
+    overflow-y: auto;
+    width: 100%;
+}
+
+.channel-name {
+    font-size: 13px;
+    color: gray;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.channel-name,
+.views-postTime {
+    margin-top: 3px;
+}
+
+.channel-name span {
+    margin: 0px;
+    font-size: medium;
+}
+
+.verify-icon {
+    width: 14px;
+    height: 14px;
+}
+
+.views-postTime {
+    font-size: 13px;
+    color: gray;
+    display: flex;
+    gap: 6px;
+}
+
+.views-postTime span {
+    font-weight: normal;
+    font-size: medium;
+    margin: 0;
+    color: gray;
+}
+
+@media (max-width: 1000px) {
+    .sidebar {
+        display: none;
+    }
+
+    .contain {
+        padding-top: 60px;
+    }
+
+    .nav {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .yt-text {
+        font-size: 16px;
+    }
+
+    .logo {
+        width: 25px;
+    }
+
+    .ham {
+        height: 18px;
+    }
+
+    .mic {
+        display: none;
+    }
+
+    .searchbox {
+        width: 100%;
+        max-width: 100%;
+        height: 35px;
+    }
+
+    .searchbox input {
+        padding: 5px;
+        font-size: 14px;
+    }
+    .search-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    }
+    .search-mobile img {
+    width: 80px;
+    }
+    .searchbox {
+    display: none;
+    }
+    .search {
+        width: 50px;
+        padding: 5px;
+    }
+
+    .right {
+        gap: 10px;
+        padding-right: 10px;
+    }
+
+    .upload,
+    .bell {
+        width: 20px;
+    }
+
+    .profile {
+        width: 25px;
+    }
+
+    ul {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    ul::-webkit-scrollbar {
+        display: none;
+    }
+
+    li.active {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .mainContainer {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .thumbnailContainer img {
+        height: 200px;
+    }
+
+    .title {
+        font-size: 14px;
+    }
+
+    .channel-name,
+    .views-postTime {
+        font-size: 12px;
+        color: #606060;
+    }
+}
